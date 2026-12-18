@@ -7,9 +7,17 @@
     <meta name="description" content="Get a little Dawuy joy in your inbox.">
     <title>Dawuy — A little joy, delivered</title>
     <style>
+      @font-face {
+        font-family: "New Font";
+        src: url("new_font.ttf") format("truetype");
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+      }
+
       :root {
         color-scheme: light;
-        font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+        font-family: "New Font", "Trebuchet MS", "Segoe UI", sans-serif;
         color: #28123e;
         background: #fff;
         font-synthesis: none;
@@ -23,17 +31,61 @@
       }
 
       body {
+        position: relative;
         min-width: 320px;
         min-height: 100vh;
         margin: 0;
-        background: linear-gradient(180deg, #ffc43b 0%, #ffe6a0 18%, #fff6db 35%, #fff 55%);
+        background: #fff;
+      }
+
+      body::before {
+        position: fixed;
+        z-index: 0;
+        inset: 0;
+        background: url("background.png") center / cover no-repeat;
+        content: "";
+        opacity: 0.4;
+        pointer-events: none;
       }
 
       .page {
+        position: relative;
+        z-index: 2;
         display: flex;
         min-height: 100vh;
         flex-direction: column;
         align-items: center;
+      }
+
+      .fragment {
+        --fragment-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 800' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='s' filterUnits='userSpaceOnUse' x='-100' y='-100' width='800' height='1000'%3E%3CfeGaussianBlur stdDeviation='14'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23s)'%3E%3Cpath d='M-60 -60H470C510 60 430 120 465 200C500 280 545 330 505 420C465 510 385 540 415 620C435 680 385 740 335 860H-60Z'/%3E%3Ccircle cx='545' cy='150' r='16' opacity='.7'/%3E%3Ccircle cx='560' cy='470' r='22' opacity='.6'/%3E%3Ccircle cx='470' cy='700' r='12' opacity='.5'/%3E%3C/g%3E%3C/svg%3E");
+        position: absolute;
+        z-index: 1;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        width: 58%;
+        pointer-events: none;
+      }
+
+      .fragment img,
+      .fragment video {
+        position: absolute;
+        inset: 0;
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        -webkit-mask-image: var(--fragment-mask);
+        mask-image: var(--fragment-mask);
+        -webkit-mask-size: 100% 100%;
+        mask-size: 100% 100%;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+      }
+
+      .green-zone-text {
+        color: inherit;
       }
 
       .footer {
@@ -44,6 +96,10 @@
         text-transform: uppercase;
       }
 
+      .footer #year {
+        font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+      }
+
       main {
         display: flex;
         flex: 1;
@@ -52,6 +108,14 @@
         width: min(100% - 40px, 560px);
         margin: 0 auto;
         padding: 16px 0 32px;
+      }
+
+      @media (min-width: 769px) {
+        main {
+          width: min(47vw, 560px);
+          margin-right: 5vw;
+          margin-left: auto;
+        }
       }
 
       .copy {
@@ -75,12 +139,22 @@
         display: block;
       }
 
+      h1 .green-zone-text {
+        display: inline;
+      }
+
       .intro {
-        max-width: 390px;
+        max-width: 500px;
         margin: 18px auto 20px;
         color: #5d4867;
-        font-size: clamp(1rem, 4vw, 1.2rem);
+        font-size: clamp(0.8rem, 4vw, 1.2rem);
         line-height: 1.7;
+      }
+
+      @media (min-width: 769px) and (max-width: 900px) {
+        .intro {
+          font-size: clamp(0.8rem, 2.1vw, 1.2rem);
+        }
       }
 
       .socials {
@@ -278,6 +352,14 @@
         text-align: center;
       }
 
+      @media (min-width: 769px) {
+        .footer {
+          width: min(47vw, 560px);
+          margin-right: 5vw;
+          margin-left: auto;
+        }
+      }
+
       @keyframes bob {
         0%, 100% { transform: translateY(0); }
         50% { transform: translateY(-9px); }
@@ -286,6 +368,18 @@
       @media (max-width: 760px) {
         main {
           padding-top: 20px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .fragment {
+          width: 100%;
+          opacity: 0.25;
+        }
+
+        .green-zone-text,
+        h1 .green-zone-text {
+          color: inherit;
         }
       }
 
@@ -331,10 +425,20 @@
           animation-iteration-count: 1 !important;
           transition-duration: 0.01ms !important;
         }
+
+        .fragment video {
+          display: none;
+        }
       }
     </style>
   </head>
   <body>
+    <div class="fragment" aria-hidden="true">
+      <img src="hovering_zone1.png" alt="">
+      <video loop muted playsinline preload="metadata" poster="hovering_zone1.png">
+        <source src="display_vid.mp4" type="video/mp4">
+      </video>
+    </div>
     <div class="page">
       <main>
         <div class="art" aria-label="Dawuy mascot illustration">
@@ -342,9 +446,9 @@
         </div>
 
         <section class="copy" aria-labelledby="headline">
-          <h1 id="headline">Dawuy </h1>
-          <p class="intro">Things change, but not your email address.
-Subscribe for important announcements.</p>
+          <h1 id="headline"><span class="green-zone-text">Daw</span>uy </h1>
+          <p class="intro"><span class="green-zone-text">Things change, but not your </span>email address.<br>
+            <span class="green-zone-text">Subscribe for important </span>announcements.</p>
 
           <nav class="socials" aria-label="Social and crowdfunding placeholders">
             <button class="social-link" type="button" title="Add your Steam profile link" aria-label="Steam social link placeholder">
@@ -391,12 +495,29 @@ Subscribe for important announcements.</p>
       </main>
 
       <footer class="footer">
-        <span>© <span id="year"></span> Dawuy · I hope you will be in awe when playing my games.</span>
+        <span>© <span id="year"></span> Dawuy</span>
       </footer>
     </div>
 
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
+
+      const backgroundVideo = document.querySelector(".fragment video");
+      const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+      function updateBackgroundVideo() {
+        if (motionPreference.matches) {
+          backgroundVideo.pause();
+          return;
+        }
+
+        backgroundVideo.play().catch(function (error) {
+          console.error("Background video playback failed:", error);
+        });
+      }
+
+      updateBackgroundVideo();
+      motionPreference.addEventListener("change", updateBackgroundVideo);
 
       document.getElementById("signup-form").addEventListener("submit", function (event) {
         event.preventDefault();
