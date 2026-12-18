@@ -519,10 +519,32 @@
       updateBackgroundVideo();
       motionPreference.addEventListener("change", updateBackgroundVideo);
 
-      document.getElementById("signup-form").addEventListener("submit", function (event) {
+      document.getElementById("signup-form").addEventListener("submit", async function (event) {
         event.preventDefault();
-        document.getElementById("form-status").textContent =
-          "Thanks for your interest! Email signups aren't connected yet.";
+        const form = event.currentTarget;
+        const submitButton = form.querySelector('button[type="submit"]');
+        const status = document.getElementById("form-status");
+        const appsScriptUrl = "https://script.google.com/macros/s/AKfycbzTg-W7Yj14z3WzPzUQ9Jh-doB1_Ab4e2NKVjCtEDx-5s7gPXWk1Nb8c8RDETo2kWfE/exec";
+
+        submitButton.disabled = true;
+        status.textContent = "Sending your email...";
+
+        try {
+          await fetch(appsScriptUrl, {
+            method: "POST",
+            mode: "no-cors",
+            body: new URLSearchParams({ email: form.elements.email.value })
+          });
+
+          status.textContent =
+            "Signup sent. This page can't confirm Google's response, so check the spreadsheet to verify it was saved.";
+          form.reset();
+        } catch (error) {
+          console.error("Could not send email signup:", error);
+          status.textContent = "Couldn't reach Google to send your signup. Please try again.";
+        } finally {
+          submitButton.disabled = false;
+        }
       });
     </script>
   </body>
