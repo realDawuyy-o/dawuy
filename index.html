@@ -527,7 +527,7 @@
         const appsScriptUrl = "https://script.google.com/macros/s/AKfycbxH75nueY9zjz6nKUO8ox_C5mWnY5ihsSaV_z-StmKJ-ZbOWEI6aOqfHNFou60t9Me7/exec";
 
         submitButton.disabled = true;
-        status.textContent = "Sending your email...";
+        status.textContent = "Adding your email to the mainling list . . . ";
 
         try {
           await fetch(appsScriptUrl, {
@@ -537,7 +537,7 @@
           });
 
           status.textContent =
-            "Signup sent. This page can't confirm Google's response, so check the spreadsheet to verify it was saved.";
+            "Thanks for signing up :D Happy Christmas! I will send you an email when I have news to share.";
           form.reset();
         } catch (error) {
           console.error("Could not send email signup:", error);
