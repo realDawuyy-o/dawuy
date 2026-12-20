@@ -194,19 +194,10 @@
         object-fit: cover;
       }
 
-      .social-link:nth-child(1) { color: #1b2838; }
-      .social-link:nth-child(2) { color: #5865f2; }
-      .social-link:nth-child(3) { color: #ff0033; }
-      .social-link:nth-child(4) { color: #c13584; }
-      .social-link:nth-child(4) svg { fill: url(#instagram-gradient); }
-      .social-link:nth-child(5) { color: #0866ff; }
-      .social-link:nth-child(6) { color: #000; }
-      .social-link:nth-child(7) { color: #05ce78; }
-
-      .social-link:last-child img {
-        border-radius: 0;
-        object-fit: contain;
-      }
+      .social-link:nth-child(1) { color: #5865f2; }
+      .social-link:nth-child(2) { color: #ff0033; }
+      .social-link:nth-child(3) { color: #0866ff; }
+      .social-link:nth-child(4) { color: #000; }
 
       .social-link:hover {
         transform: translateY(-2px);
@@ -450,38 +441,19 @@
           <p class="intro"><span class="green-zone-text">Things change, but not your </span>email address.<br>
             <span class="green-zone-text">Subscribe for important </span>announcements.</p>
 
-          <nav class="socials" aria-label="Social and crowdfunding placeholders">
-            <button class="social-link" type="button" title="Add your Steam profile link" aria-label="Steam social link placeholder">
-              <img src="steam_icon.webp" alt="" aria-hidden="true">
-            </button>
-            <button class="social-link" type="button" title="Add your Discord invite link" aria-label="Discord social link placeholder">
+          <nav class="socials" aria-label="Social media">
+            <a class="social-link" href="https://discord.gg/wEvhZr2p8" target="_blank" rel="noopener noreferrer" title="Discord" aria-label="Discord">
               <img src="discord_logo.png" alt="" aria-hidden="true">
-            </button>
-            <button class="social-link" type="button" title="Add your YouTube channel link" aria-label="YouTube social link placeholder">
+            </a>
+            <a class="social-link" href="https://www.youtube.com/@theMoiMoii" target="_blank" rel="noopener noreferrer" title="YouTube" aria-label="YouTube">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.12C19.55 3.57 12 3.57 12 3.57s-7.55 0-9.4.51A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.12c1.85.51 9.4.51 9.4.51s7.55 0 9.4-.51a3 3 0 0 0 2.1-2.12A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.55 15.58V8.42L15.82 12l-6.27 3.58Z"/></svg>
-            </button>
-            <button class="social-link" type="button" title="Add your Instagram profile link" aria-label="Instagram social link placeholder">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <defs>
-                  <linearGradient id="instagram-gradient" x1="0%" y1="100%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="#feda75"/>
-                    <stop offset="35%" stop-color="#fa7e1e"/>
-                    <stop offset="65%" stop-color="#d62976"/>
-                    <stop offset="100%" stop-color="#4f5bd5"/>
-                  </linearGradient>
-                </defs>
-                <path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.5-3a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5Z"/>
-              </svg>
-            </button>
-            <button class="social-link" type="button" title="Add your Facebook profile link" aria-label="Facebook social link placeholder">
+            </a>
+            <a class="social-link" href="https://www.facebook.com/profile.php?id=61597827476321" target="_blank" rel="noopener noreferrer" title="Facebook" aria-label="Facebook">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.87.24-1.46 1.5-1.46h1.7V3.96c-.3-.04-1.33-.13-2.53-.13-2.5 0-4.2 1.52-4.2 4.31V10H7.2v3h2.8v8h3.5Z"/></svg>
-            </button>
-            <button class="social-link" type="button" title="Add your X profile link" aria-label="X social link placeholder">
+            </a>
+            <a class="social-link" href="https://x.com/DawuyUyuyuyu" target="_blank" rel="noopener noreferrer" title="X" aria-label="X">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.78 7.75L23.2 22h-6.25l-4.9-7.4L5.58 22H2.45l7.25-8.29L1.8 2h6.4l4.43 6.76L18.9 2Zm-1.1 18h1.73L7.28 3.9H5.42L17.8 20Z"/></svg>
-            </button>
-            <button class="social-link" type="button" title="Add your Kickstarter campaign link" aria-label="Kickstarter campaign link placeholder">
-              <img src="kickstarter_logo.png" alt="" aria-hidden="true">
-            </button>
+            </a>
           </nav>
 
           <form class="signup" id="signup-form">
