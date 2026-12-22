@@ -287,6 +287,15 @@
         display: none;
       }
 
+      .page.is-subscribed .signup,
+      .page.is-subscribed .form-note {
+        display: none;
+      }
+
+      .page.is-subscribed .form-status {
+        font-size: 1.56rem;
+      }
+
       .art {
         position: relative;
         display: grid;
@@ -499,7 +508,7 @@
         const appsScriptUrl = "https://script.google.com/macros/s/AKfycbxH75nueY9zjz6nKUO8ox_C5mWnY5ihsSaV_z-StmKJ-ZbOWEI6aOqfHNFou60t9Me7/exec";
 
         submitButton.disabled = true;
-        status.textContent = "Adding your email to the mainling list . . . ";
+        status.textContent = "Adding your email to the mailing list . . . ";
 
         try {
           await fetch(appsScriptUrl, {
@@ -510,6 +519,7 @@
 
           status.textContent =
             "Thanks for signing up :D Happy Christmas! I will send you an email when I have news to share.";
+          document.querySelector(".page").classList.add("is-subscribed");
           form.reset();
         } catch (error) {
           console.error("Could not send email signup:", error);
