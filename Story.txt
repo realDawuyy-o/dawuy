@@ -7,12 +7,9 @@ the first thing i did was this
 I have always been here as time exist and will be here long after you are gone
 
 you will meet death 3 times throughout the game 
+- the first time will be when we first die in the first world 
+- the second time is when we are knocked out at some world 
 
-the first time will be when we first die in the first world 
-
-the second time is when we are knocked out at some world 
-
-and hopefully the ending is where 
 
 the bush dudes once we get up from the vertical space, we immediately got tranquilizer dart by the bush dudes 
 -> eye effect and blurry untill we wake up and have to wiggle to get down 
@@ -76,3 +73,104 @@ rewards during all of this:
 - 2 new instruments 
 - money 
 - fud (heals you) 
+
+
+Parse music notes with correct length 
+-Why are we not putting it into a component -> making a music note parser; Otherwise we have to change 
+the parse function in every place called 
+- NOPE, keep it clean 
+- add an enum called note types 
+{
+    - half note
+    - quarter note 
+    - eight notes
+    - sixteenth note 
+    - whole note 
+}
+- maybe we could add a another function call parse_note_type -> called at the end of the current parse function 
+
+***
+- instead of adding a separate bar for the note -> can we just integrate that into the sprite ?
+I DONT LIKE this idea it will make all the dependent code super messy -> maybe simplify 
+- probably have this would be in the note type
+***
+
+
+There is gonna be an altar on the surface that have strips of white cloth hanging on a giant 
+instrument and surrounding stone pillars that people put food on 
+-> villagers will talk about how food have been stolen during the night. Some kids say 
+a giant monster crawl out of the cave and steal it can you believe it ? If that was true 
+then the kid would ve beeen eaten. 
+
+first time meeting cavekeeper:
+Slow down, kid. You have to be a musciian to go through.
+You do know how the cave works right ? 
+- Uhhh . . tell me ?
+- Yep
+    -> cool now go graduate from Owly's classroom and comeback
+        - Ayy okay!
+        - Owly's classroom ?
+            - -to enter the caves . . .You need to graduate from Owly class room from the right hill
+we are at the village of . . . the tunnel leads us to the surface  
+at the foot of the mountain to go to other places.
+-> why don't we just yoink our way down and fall in the water
+    - haha funny . . . 
+        --> To enter the caves . . . 
+-> Okay . . . so why do I need to be a musician to just go down?
+    - Because the underground is filled with structures that are music enchanted
+    without knowing how to play, you ll die. 
+        - talking about dramatic . . . 
+        - pffff
+    -to enter the caves . . .You need to graduate from Owly class room from the right hill 
+    Good off you go now !
+
+- repeating line: I am not letting you go unless you graduate . . .
+
+
+Owly class room:
+- scene start with a door creaking sound -> dialogue
+- how about if it started pitch black . . . who are you ? 
+-> I am . . .
+    - To
+    - Ea  
+    - Ja
+    - Bu 
+    - Sna 
+    - Plo  
+
+and what ?  
+    - Ea 
+    - blerb
+    - Ato 
+    - Maru 
+    -
+
+. . . 
+
+-> . . . That's a perculiar name, pretty sure have not seen you before!
+that thing in your hand -> play me this melody 
+
+-> complete: --> a child's melody play in full -> we have 2 choice
+- I can't see aynything
+- okay but who are you ?
+
+classroom shine bright again -> I am Owly (start dialogue)
+
+current flow:
+player go down -> opens up the panel see that only 1 key is inserted and the other 2 are missing 
+-> go explore, found out that C is moving block horizontally
+-> G to move blocks vertically 
+-> fount out about the froggo Rippy and learn about his missing brother, he will give you an attack
+musical instrument that can polymorphs into any weapon, the sky is the limit  -> can now break stuff 
+break the door and will encounter the first boss who was just stealing food on the surface
+
+ToDO list 22.12.2026
+- implement owlyclassroom start with pitch black curtain -> go straight to talking
+- add new cavekeeper loop + waiting NPC base -> this should just be a separate actor
+with begin overlap -> add into qeueu (walking actor / player). Once it is our turn we can talk other
+wise if we try to walk forward -> push back and the character buzzes and jumps 
+- add a stone with G as moving vertical blocks 
+- the blocks in the matrix game could be chord blocks -> later on one of the three character will play 
+chords and not notes 
+- add separate inventory tab 
+- probably have a boolean to check which function is with the keys when being presed 
