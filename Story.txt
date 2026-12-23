@@ -164,7 +164,23 @@ player go down -> opens up the panel see that only 1 key is inserted and the oth
 musical instrument that can polymorphs into any weapon, the sky is the limit  -> can now break stuff 
 break the door and will encounter the first boss who was just stealing food on the surface
 
-ToDO list 22.12.2026
+ToDO list 23.12.2026
+- (1) add note type parser (DONE, oh mah gawd)
+
+it lerp the opacity of the note -> upon complete -> tint and add to the pprogression  
+(done) with the pressing next note before the previous note complete -
+-> next problem is releasing the note before it is done will 
+what triggers early release -> when we are evaluating and the note isnt ppressed anymore 
+
+
+- (2) add new cavekeeper loop + waiting NPC base -> this should just be a separate actor
+with begin overlap -> add into qeueu (walking actor / player). Once it is our turn we can talk other
+wise if we try to walk forward -> push back and the character buzzes and jumps 
+
+
+
+
+
 - implement owlyclassroom start with pitch black curtain -> go straight to talking
 - add new cavekeeper loop + waiting NPC base -> this should just be a separate actor
 with begin overlap -> add into qeueu (walking actor / player). Once it is our turn we can talk other
