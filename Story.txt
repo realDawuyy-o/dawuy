@@ -214,7 +214,8 @@ we need to scale it how -> have a b
 we can play 1 -> listen again to see if 1 is good -> have the ability to switch to 2 and record 2 -> can resset and record 2 again -> if 
 oke can move on to 2 
 
-
+how to make it robust and complete now ? we will have a 
+- add delay to the following tracks 
 
 
 
