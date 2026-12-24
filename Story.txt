@@ -165,7 +165,8 @@ musical instrument that can polymorphs into any weapon, the sky is the limit  ->
 break the door and will encounter the first boss who was just stealing food on the surface
 
 ToDO list 23.12.2026
-- (1) add note type parser (DONE, oh mah gawd)
+- (1)  (DONE, oh mah gawd)
+add note type parser
 
 it lerp the opacity of the note -> upon complete -> tint and add to the pprogression  
 (done) with the pressing next note before the previous note complete -
@@ -173,20 +174,59 @@ it lerp the opacity of the note -> upon complete -> tint and add to the pprogres
 what triggers early release -> when we are evaluating and the note isnt ppressed anymore 
 
 
-- (2) add new cavekeeper loop + waiting NPC base -> this should just be a separate actor
+- (2) (DONE, oh mah gawd)
+add new cavekeeper loop + waiting NPC base -> this should just be a separate actor 
 with begin overlap -> add into qeueu (walking actor / player). Once it is our turn we can talk other
 wise if we try to walk forward -> push back and the character buzzes and jumps 
 
+- the queue will have waiting 
+
+
+- (3)  (DONE, missing sprite tho)
+- add a stone with G as moving vertical blocks 
+
+
+
+ToDo list 24.12.2026
+
+(1)
+-A composer system where we can record and switch between diffrent characters to play 
+
+-> basically have different musical station 
+
+we need to scale it how -> have a b
+
+- press 1 to to switch between them 
+- among swithing between them, you also will now play a different instrument
+- should have a recording system 
+    - tracks the time when each note was played  -> 11 seconds is probably good enough here
+    - when we press a, it will start recording at from the start for that specific character -> should we have an audio visualizer here ? 
+    - it if runs out of time, then it will automatically close and save for now 
+    - we should have timestamps array of press notes and release notes 
+    at the end we have to interact with the station to hear the full recording ? 
+
+    okay lets try that 
+
+    woah one thing i realise is that if we use a map to track key press and timestamp -> create an edge case where if we play too
+    perfect then we can't have 2 key - value pair map to the same timestamp -> use 2 separate arrays for this 
+
+
+we can play 1 -> listen again to see if 1 is good -> have the ability to switch to 2 and record 2 -> can resset and record 2 again -> if 
+oke can move on to 2 
 
 
 
 
-- implement owlyclassroom start with pitch black curtain -> go straight to talking
+
 - add new cavekeeper loop + waiting NPC base -> this should just be a separate actor
 with begin overlap -> add into qeueu (walking actor / player). Once it is our turn we can talk other
 wise if we try to walk forward -> push back and the character buzzes and jumps 
-- add a stone with G as moving vertical blocks 
+
 - the blocks in the matrix game could be chord blocks -> later on one of the three character will play 
 chords and not notes 
 - add separate inventory tab 
 - probably have a boolean to check which function is with the keys when being presed 
+- implement owlyclassroom start with pitch black curtain -> go straight to talking
+
+- voice for dialogue: record myself or someone saying every letter of the alphabet and distort it and have it played 
+character by character in game 
