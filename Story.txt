@@ -189,7 +189,7 @@ wise if we try to walk forward -> push back and the character buzzes and jumps
 
 ToDo list 24.12.2026
 
-(1)
+(1) (DONE for now still not having manual set when to record and when to stopp record)
 -A composer system where we can record and switch between diffrent characters to play 
 
 -> basically have different musical station 
@@ -214,14 +214,15 @@ we need to scale it how -> have a b
 we can play 1 -> listen again to see if 1 is good -> have the ability to switch to 2 and record 2 -> can resset and record 2 again -> if 
 oke can move on to 2 
 
-how to make it robust and complete now ? we will have a 
-- add delay to the following tracks 
+how to make it robust and complete now ? (STILL OPEN)
 
 
-
+(2) (dialogue) 
 - add new cavekeeper loop + waiting NPC base -> this should just be a separate actor
 with begin overlap -> add into qeueu (walking actor / player). Once it is our turn we can talk other
 wise if we try to walk forward -> push back and the character buzzes and jumps 
+
+
 
 - the blocks in the matrix game could be chord blocks -> later on one of the three character will play 
 chords and not notes 
