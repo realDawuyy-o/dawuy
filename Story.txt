@@ -224,11 +224,43 @@ wise if we try to walk forward -> push back and the character buzzes and jumps
 
 
 
+Todo List 25.12.2026:
+
+(1) (done)
+- make the vertical block (G)
+
+
+
+Todo list 26.12.2026
+
 - the blocks in the matrix game could be chord blocks -> later on one of the three character will play 
 chords and not notes 
+(try drums fro this )
+ - design the lift area 
+    utilize bouncing off the enemy's head (they must have a respawn maybe fall down from the middle hole ?)
+- one goes up, one goes down -> add a signal for which one leads to which and maybe draw a path that we want the player to go ?
+- combine lift mechanism with music block mechanism ?
+- need to activate 2 level on two side of the map in order to open the elevator in the middle 
+- immediately see the big cave lift's key dangling -> clam before the storm 
+
+
+
 - add separate inventory tab 
 - probably have a boolean to check which function is with the keys when being presed 
 - implement owlyclassroom start with pitch black curtain -> go straight to talking
 
 - voice for dialogue: record myself or someone saying every letter of the alphabet and distort it and have it played 
 character by character in game 
+
+- the bushes at the pool are having a pool party with weird pop music that they say people don't really like
+but these younger bushes love it so they hang out there and play it 
+-> the DJ bush will be like yo I need your help to make good music for this pool party man, or else they would think im not cool.
+in the chorus of the song have 3 small bushes harmonize like in the  
+BEATPELLA HOUSE - HIPHOP MEDLEY (BEATBOX)
+BEATPELLA HOUSE - K-POP MEDLEY (BEATBOX)
+
+
+The music vibe 
+- for the trailer 
+ovbiously legend of 2 opening ost
++ U137 music
