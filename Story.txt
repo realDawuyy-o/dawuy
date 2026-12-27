@@ -233,17 +233,54 @@ Todo List 25.12.2026:
 
 Todo list 26.12.2026
 
-- the blocks in the matrix game could be chord blocks -> later on one of the three character will play 
-chords and not notes 
-(try drums fro this )
+(1)
  - design the lift area 
     utilize bouncing off the enemy's head (they must have a respawn maybe fall down from the middle hole ?)
 - one goes up, one goes down -> add a signal for which one leads to which and maybe draw a path that we want the player to go ?
 - combine lift mechanism with music block mechanism ?
 - need to activate 2 level on two side of the map in order to open the elevator in the middle 
 - immediately see the big cave lift's key dangling -> clam before the storm 
+- have stronger bush that can only crushed with an elevator -> they wiill hold certain instrument 
+- elevator will have barriers that ensure the player is inside whenever it is activated 
 
 
+
+
+Todo list 27.12.2026
+
+(2) design the prison actors with swinging ropes and captured Rippy 
+
+Maybe the bush that help us is the one with the big butts
+
+- need prision actor separaate cage and bars 
+- upon freeing them they will despawn -> we will just hide while you can get us out of here 
+- they will help us in the next bost fight with the bard sorcerer
+
+
+
+Yea we should def get a drum from a a side quest for this boss fight 
+*Phase 1:
+he teleports and play one of the three melody:
+the 
+#1: just summon 3 fireballs on his head  and shoot at us  (quick)
+#2: clone into 3 different shadow all shooting joint power to create a big ball after the channel, slam it down and damage everyone
+#3: 
+this is not musical
+
+Phase 1:
+#1 play the same chord as he to hold his project tile still and break them (he ll throw a giant boulder)
+#2 maybe the arena will have a vertical rock where we will have to play it down to shield us when he is performing the 3 clone attack
+-> have attack where he is mad about us doing that and he play the same song smashing rock upp and down across the arena and put them back once the attack is over
+the NPC will harmmonize with us to break the rocks 
+
+fight me fair and square with honor, rat  -> do you even have honor ? (Yes / Nuh uh)
+Phase 2:
+- matrix musical game: use the drum for moving and the weapon for attacking -> good memory and navigate challenge 
+- upon almost defeat -> he sign a contract with death himself setting himself ablaze for 30 seconds -> now a game of chase 
+
+- the blocks in the matrix game could be chord blocks -> later on one of the three character will play 
+chords and not notes 
+(try drums fro this )
 
 - add separate inventory tab 
 - probably have a boolean to check which function is with the keys when being presed 
