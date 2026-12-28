@@ -248,13 +248,17 @@ Todo list 26.12.2026
 
 Todo list 27.12.2026
 
-(2) design the prison actors with swinging ropes and captured Rippy 
+(1) design the prison actors with swinging ropes and captured Rippy (done)
 
 Maybe the bush that help us is the one with the big butts
 
 - need prision actor separaate cage and bars 
 - upon freeing them they will despawn -> we will just hide while you can get us out of here 
 - they will help us in the next bost fight with the bard sorcerer
+- need a musical lock
+
+
+(2)
 
 
 
@@ -274,9 +278,18 @@ Phase 1:
 the NPC will harmmonize with us to break the rocks 
 
 fight me fair and square with honor, rat  -> do you even have honor ? (Yes / Nuh uh)
+
+
+some additionl goals
+- repurposes the display station used for key mapping to make a sign actor displaying stuff when we go by 
+
+
 Phase 2:
 - matrix musical game: use the drum for moving and the weapon for attacking -> good memory and navigate challenge 
 - upon almost defeat -> he sign a contract with death himself setting himself ablaze for 30 seconds -> now a game of chase 
+
+
+maybe we just need to move our block to hit the boss instead of having a hit weponm
 
 - the blocks in the matrix game could be chord blocks -> later on one of the three character will play 
 chords and not notes 
@@ -301,3 +314,19 @@ The music vibe
 - for the trailer 
 ovbiously legend of 2 opening ost
 + U137 music
+
+
+
+- have a cure all scroll thta should only be used one 
+if we tried to clone it on our own and play it to save someone -> we instantly get teleported to Deathw and confront him
+
+-> a case scenartio where we could use this is to save Nub's mom 
+
+
+multipage mechanism: 
+- have a variable call page num parse each 8 and pop 8 out of the array and keep repeating 
+- since the melody checking in manager is based on the array and is not constrained by 8 intervals this should work easily 
+
+
+have cutous of a writing that left the words making a poem like that book Jonathan Blow talk about in 
+https://www.youtube.com/watch?v=YuHNq46mAHk
