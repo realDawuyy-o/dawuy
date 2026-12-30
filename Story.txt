@@ -258,11 +258,8 @@ Maybe the bush that help us is the one with the big butts
 - need a musical lock
 
 
-(2)
-
-
-
-Yea we should def get a drum from a a side quest for this boss fight 
+(2) (SORT OF DONE| REFINE TOMORROW)
+Use Harp for this boss fight
 *Phase 1:
 he teleports and play one of the three melody:
 the 
@@ -277,11 +274,89 @@ Phase 1:
 -> have attack where he is mad about us doing that and he play the same song smashing rock upp and down across the arena and put them back once the attack is over
 the NPC will harmmonize with us to break the rocks 
 
-fight me fair and square with honor, rat  -> do you even have honor ? (Yes / Nuh uh)
+(3) Prototype for water slide (SORT OF DONE | FIX BUG TMR + ADD ART)
 
 
-some additionl goals
-- repurposes the display station used for key mapping to make a sign actor displaying stuff when we go by 
+
+
+Todo list 28.12.2026 
+(1) Fix bug and make sure the waater slide work all the time now  (DONE)
+
+(2)  some additionl goals
+- repurposes the display station used for key mapping to make a sign actor displaying stuff when we go by (this is actually already SEMI DONE only need art)
+
+(3) multiple section sheet notes parsing  (on going)
+-  can parse more than 8 notes now with automatic next paage
+- may need optimize in the future
+- displayed wrong note case: the index should be %8 as well + the progress check in the music manager checkpoints
+every page and not reset completely if we have already move on to another page ?
+
+may be have a boolean to hard reset or soft reset upon playing wrong note 
+
+
+(4) Add the music sheet bank mechanic for the inventory
+- try to do this for a music challenge rock first -> buffer all the notes beyond 8 and have a page counter var -> reparse every 8 notes played successful 
+
+music manager
+
+whenever we recieve a sheet longer than 8 notes what happen ? 
+
+iif we have 10 notes 
+-> parse the first 8, save the REST to an array,
+-> after finish playing first 8 -> current note in progression mod 8 = 0, check if the REST array is empty -> not then parse the next 8 -> repeat
+-> if REST is empty -> complete 
+
+- the sheet is basically a melody struct array stored in the inventory
+- add separate inventory tab 
+- probably have a boolean to check which function is with the keys when being presed 
+(5) Refine the matrix moving music block Boss #2 
+
+
+
+Todo list 29.12.2026
+
+(1) Refine parsing multiple page and auto incrementing moving on to next page (DONE)
+
+
+(2) animate the crying kid and his mom -> also a scene of the boss playing the backtrack for us as well ? 
+- animation for th kid done
+- missing animation for the mother though
+
+
+Todo list 30.12.2026
+
+
+(1) refactor all the music parsing code -> remove array of note heeeights and lengths separately and fix all the dependencies 
+- replace all the places using those arrays with the enotes arrayu 
+- for the song performance, have a cursor 
+
+(2) add subtle animation for the mother 
+- we need a birth animation
+- and also a sleeping mom animation afterwards as well
+
+
+(3) Art
+- a similar clock structure like that in Project Hail mary with 3 steps of mechanical rotating 
+- we need something related to food that the boss steal right after we finish graduating from the owly classroom
+- there should bee a statue worshipping Death in somewhere on the surface e
+
+
+-> thee activation object must be on the ground then (a giant bouldeer)
+
+
+
+some fun low eeffort:
+- rope hanging sound effect for prison
+- a cutscene object ?  probably something that has the ref of all the actors included ( keep as minimal as possible)
++ their moving function ? 
+
+
+
+
+current problem, the checking registring the right note was based on the array of notes played, so what now ? 
+
+
+(2) constant speed moving cursor for the player musical game ? + Keydisplay 
 
 
 Phase 2:
@@ -295,8 +370,7 @@ maybe we just need to move our block to hit the boss instead of having a hit wep
 chords and not notes 
 (try drums fro this )
 
-- add separate inventory tab 
-- probably have a boolean to check which function is with the keys when being presed 
+
 - implement owlyclassroom start with pitch black curtain -> go straight to talking
 
 - voice for dialogue: record myself or someone saying every letter of the alphabet and distort it and have it played 
@@ -330,3 +404,17 @@ multipage mechanism:
 
 have cutous of a writing that left the words making a poem like that book Jonathan Blow talk about in 
 https://www.youtube.com/watch?v=YuHNq46mAHk
+
+
+the ending is to reach the city of the grown ups just to realize it is so boring and the journey and beyond  that 
+was the point all along ? 
+
+
+***tên nhân vật là tên game 
+tên 
+
+
+register for X pro and message jonathan blow on 15/1 
+
+
+******Cancel Discord and X before the end of the month 
