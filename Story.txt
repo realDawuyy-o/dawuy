@@ -327,8 +327,18 @@ Todo list 30.12.2026
 
 
 (1) refactor all the music parsing code -> remove array of note heeeights and lengths separately and fix all the dependencies 
-- replace all the places using those arrays with the enotes arrayu 
+- replace all the places using those arrays with the enotes arrayu (DONE)
 - for the song performance, have a cursor 
+- what happens to empty notes or breaks ? 
+    - for empty notes, all of them should be depleted right away after we finish aa long note -> like a white one 
+        if next is empty note -> call successful register and repeat, this will stop until we auto register the last empty note
+        and is listening for the next meant-to-be-played note 
+    - breaks should work the same, maybe the let the cursor trigger that ?
+    - so the ID for the break | empty note is 4 -> we add them manually to the play array when the time of that is there and also
+    a boolean have a different increment thing -> the chheck if still press while playing can be a problem so that is why we are 
+    doing it thihs way -> to keep using the same checking mechanism 
+    
+
 
 (2) add subtle animation for the mother 
 - we need a birth animation
