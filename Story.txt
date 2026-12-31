@@ -337,18 +337,49 @@ Todo list 30.12.2026
     - so the ID for the break | empty note is 4 -> we add them manually to the play array when the time of that is there and also
     a boolean have a different increment thing -> the chheck if still press while playing can be a problem so that is why we are 
     doing it thihs way -> to keep using the same checking mechanism 
-    
+
+- any white half note is followed by an empty note -> non display 
+- any whole white note filled the whole thing 
+- add keey display on each not for beginnrs 
+
+- this lullaby song will be the musical owly test 
+
+CURRENT SOLUTION: play our part then cut to the highlight or just play a chorus part cutscene together, no playing with backtrack
+
+have a timestamp for each played melody to look for song 
+- how about quantizing each part of the song according to the chunk ?  bad idea -> the backtrack might not play continously 
 
 
-(2) add subtle animation for the mother 
-- we need a birth animation
-- and also a sleeping mom animation afterwards as well
+- should have a next section first note display 
+
+
+a major set back of this is for the other mini games it just keep moving if you make emistake at one point it is properly spaced out
+and you can keep trying again for the next one 
+
+(2) add subtle animation for the mother (DONE)
+- we need a birth animation (Just speed up the animation for the squinting face)
+- and also a sleeping mom animation afterwards as well (relaxed eye), replaced eyes
+
+
+
+(3) Cutscene actor -> get all the refs of boss, wife, son
+a block door 
+after play the song -> play the instrumental part
+-> hapy back story after that camera to the door open up 
+
+
+come out I'll give u a life up 
+
+the wife and son happy walking animation in the background 
+
 
 
 (3) Art
+- draw frame movie for the boss 1 and his family 
 - a similar clock structure like that in Project Hail mary with 3 steps of mechanical rotating 
 - we need something related to food that the boss steal right after we finish graduating from the owly classroom
 - there should bee a statue worshipping Death in somewhere on the surface e
+
 
 
 -> thee activation object must be on the ground then (a giant bouldeer)
@@ -414,3 +445,16 @@ multipage mechanism:
 
 have cutous of a writing that left the words making a poem like that book Jonathan Blow talk about in 
 https://www.youtube.com/watch?v=YuHNq46mAHk
+
+
+the remaining 15 days should be spent to really refine the gameplay of the first world
+- Owly classroom actual content + drawings illustration
+- refine the 2nd boss fight
+- add dialogues to all the existing characters 
+- ddo the cut scene nicely 
+- design the last character needed for this demo  + his story 
+- cutscene reuinon of the frog 
+- minigame of water slide 
+
+
+
